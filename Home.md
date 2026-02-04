@@ -1,2 +1,9 @@
 Welcome to the Survey-Plattform wiki!
 
+###Zugangsdaten siehe Moodle
+
+###ERD Entwicklung 
+[ERD_Entwickeln2.pdf](https://github.com/user-attachments/files/25074183/ERD_Entwickeln2.pdf)
+
+### Zielanalyse
+[Zielanalyse.pdf](https://github.com/user-attachments/files/25074296/Zielanalyse.pdf)
