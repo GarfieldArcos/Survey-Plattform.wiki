@@ -10,3 +10,9 @@ Welcome to the Survey-Plattform wiki!
 
 ### Unternehmensprofil 
 [Unternehmensprofil.pdf](https://github.com/user-attachments/files/25091064/Unternehmensprofil.pdf)
+
+### Lastenheft 
+[Lastenheft.pdf](https://github.com/user-attachments/files/25091487/Lastenheft.pdf)
+
+### Pflichtenheft 
+[Pflichtenheft.pdf](https://github.com/user-attachments/files/25091505/Pflichtenheft.pdf)
