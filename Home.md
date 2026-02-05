@@ -7,3 +7,6 @@ Welcome to the Survey-Plattform wiki!
 
 ### Zielanalyse
 [Zielanalyse.pdf](https://github.com/user-attachments/files/25074296/Zielanalyse.pdf)
+
+### Unternehmensprofil 
+[Unternehmensprofil.pdf](https://github.com/user-attachments/files/25091064/Unternehmensprofil.pdf)
