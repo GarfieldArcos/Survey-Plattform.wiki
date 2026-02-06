@@ -1,5 +1,7 @@
 Welcome to the Survey-Plattform wiki!
 
+http://localhost/survey_app/public/
+
 ### Zugangsdaten siehe Moodle
 
 ### ERD Entwicklung 
